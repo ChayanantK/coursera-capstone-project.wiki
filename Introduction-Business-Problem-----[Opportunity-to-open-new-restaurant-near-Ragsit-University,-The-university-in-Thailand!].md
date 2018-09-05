@@ -1,2 +1,2 @@
-![](![coverpage](https://user-images.githubusercontent.com/42993724/45104525-81f19180-b15c-11e8-9bf1-4353cf000d94.JPG))
+
 Hello everyone, I'm Chayanant from Thailand. 2 of my friend, Achi and Poom want to know about is it still have an opportunity to open an restaurant around Rangsit University in Thailand. They asked this question to me because I have lived in there for 24 years. There have a lot of demand of restaurant because Rangsit university student almost quite rich because tuition fee quite expensive. I  have seen a lot of them open and close for 24 years. I said a lot, lots of them close. May be only have 40% can survive.
