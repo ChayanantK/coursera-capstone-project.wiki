@@ -16,8 +16,7 @@ Foursquare API is suit to this project because first we want to know how many re
 ### **Methodology**
 ![med](https://user-images.githubusercontent.com/42993724/45106797-d21f2280-b161-11e8-8f57-da072dfc8815.JPG)
 
-To solve the problem, first use Foursquare API to get database of all Thai, Japanese, Chinese and Italian restaurant that around Rangsit University in 2 kilometer (I use this number because almost Rangsit university student almost have a vehicle) in Json type and then change into dataframe by using Pandas. Next, Create the map for visualization by using Folium to see how the competitor are locate near the ragsit university to decide that is already red ocean for each type of restaurant Thai, Japanese, Chinese and Italian. 
- and then calculate average rating for each type of restaurant, average distance for each type of restaurant and the last thing is how many of them.
+To solve the problem, first use Foursquare API to get database of all Thai, Japanese, Chinese and Italian restaurant that around Rangsit University in 2 kilometer (I use this number because almost Rangsit university student almost have a vehicle) in Json type and then change into dataframe by using Pandas. Next, Create the map for visualization by using Folium to see how the competitor are locate near the ragsit university to decide that is already red ocean for each type of restaurant Thai, Japanese, Chinese and Italian. Last, calculate average rating for each type of restaurant, average distance for each type of restaurant and the last thing is how many of them, and plot all of these by using Matplotlib.
 
 
 
