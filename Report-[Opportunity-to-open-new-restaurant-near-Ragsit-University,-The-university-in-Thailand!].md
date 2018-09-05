@@ -20,7 +20,13 @@ To solve the problem, first use Foursquare API to get database of all Thai, Japa
 
 ![chart3](https://user-images.githubusercontent.com/42993724/45107844-152ec500-b165-11e8-8922-241cd74725f2.JPG)
 ### **Results**
-The number of each restaurant is Thai 24, Japanese 18, Italian 2 and Chinese 3.The type of restaurant that already have a lot of competitors is Thai restaurant and Japanese restaurant. For Italian restaurant, Chinese restaurant have just a few Unfortunately the data of Rating restaurants around there not have on Foursquare, maybe it that because Foursquare not popular in Thailand.But, the show must go on. Next, average distance of restaurants for Thai is 995.625000 meter, for Japanese 875.333333 meter, for Chinese 411.333333 meter and for Italian 1240.500000 meter. 
+The number of each restaurant is Thai 24, Japanese 18, Italian 2 and Chinese 3.The type of restaurant that already have a lot of competitors is Thai restaurant and Japanese restaurant. For Italian restaurant, Chinese restaurant have just a few Unfortunately the data of rating restaurants around there are not have on Foursquare, maybe it that because Foursquare not popular in Thailand.But, the show must go on. Next, average distance of restaurants for Thai is 995.625000 meter, for Japanese 875.333333 meter, for Chinese 411.333333 meter and for Italian 1240.500000 meter. The Average distance of Italian restaurant is very high.
+
+### **Discussion**
+Based on the data that we get in the Results section. Thai restaurant and Japanese restaurant is already have a lot of competitors.So will not going to go to fight with them. And, how could we decide between Chinese and Italian, like I said before the rating restaurants around there are not have on Foursquare, so we will make the decision by look at the average distance of restaurant from Rangsit University. Finally we got it, we should open the new Italian restaurant around Ragsit University.
+
+
+
 
 
 
