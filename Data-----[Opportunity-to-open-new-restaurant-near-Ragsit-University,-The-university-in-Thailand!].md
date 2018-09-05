@@ -1,0 +1,4 @@
+![four](https://user-images.githubusercontent.com/42993724/45105393-57083d00-b15e-11e8-9a67-1999eb08e1d0.JPG)
+
+Foursquare API is suit to this project because first we want to know how many restaurants is already open around the university, what rating that they get and how their far form the university and type of all restaurant.And, Foursquare have all the data that I want.
+How to use Foursquare API, First use the API to get database in Json type and then change it to dataframe. Next, Create the map for visualization and then calculate average rating for each type of restaurant, average distance for each type of restaurant and the last thing is how many of them.
