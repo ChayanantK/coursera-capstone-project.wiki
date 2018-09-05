@@ -25,6 +25,9 @@ The number of each restaurant is Thai 24, Japanese 18, Italian 2 and Chinese 3.T
 ### **Discussion**
 Based on the data that we get in the Results section. Thai restaurant and Japanese restaurant is already have a lot of competitors.So will not going to go to fight with them. And, how could we decide between Chinese and Italian, like I said before the rating restaurants around there are not have on Foursquare, so we will make the decision by look at the average distance of restaurant from Rangsit University. Finally we got it, we should open the new Italian restaurant around Ragsit University.
 
+### **Conclusion**
+In Introduction Business Problem, Achi and Poom want to know how many of competitor around the Rangsit University in each type of restaurant Thai, Japanese, Chinese and Italian. After get the data from Foursquare API and clean it, I have plot the location of their competitor to show them. And then, Chose Chinese and Italian restaurant because Thai and Japanese restaurant already have opened a lot (24, 18).Then, we look at the distance of average restaurant of these 2 type and see no Italian restaurant close to the university. So, we chose to open the new Italian restaurant.
+
 
 
 
